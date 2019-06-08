@@ -1,22 +1,3 @@
-# D3L9-cell 5
-## error msg:
----------------------------------------------------------------------------
-FeatureNotFound                           Traceback (most recent call last)
-<ipython-input-1-c05c55db0b52> in <module>
-      8 # Parse the file object into a XML Structured Document, AKA : KML Document Object Model (DOM)
-      9 with open('/dsa/data/all_datasets/geonode-Syria_IDPSites_2015LateJun_HIU_DoS.kml', encoding='Latin-1') as kml_file_object:
----> 10     dom = BeautifulSoup(kml_file_object,'xml')
-     11 
-     12 for pm in dom.findAll('Placemark'):
-
-/opt/conda/lib/python3.7/site-packages/bs4/__init__.py in __init__(self, markup, features, builder, parse_only, from_encoding, exclude_encodings, **kwargs)
-    194                     "Couldn't find a tree builder with the features you "
-    195                     "requested: %s. Do you need to install a parser library?"
---> 196                     % ",".join(features))
-    197             builder = builder_class()
-    198             if not (original_features == builder.NAME or
-
-FeatureNotFound: Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?
 
 # D3L9-cell 1 
 ## error msg:
@@ -58,3 +39,26 @@ soup = BeautifulSoup(html, "lxml")
 
 ### conda
 tried the same package installation as described above but didn't work on conda, may need admin's help
+
+
+# D3L9-cell 5
+## error msg:
+---------------------------------------------------------------------------
+FeatureNotFound                           Traceback (most recent call last)
+<ipython-input-1-c05c55db0b52> in <module>
+      8 # Parse the file object into a XML Structured Document, AKA : KML Document Object Model (DOM)
+      9 with open('/dsa/data/all_datasets/geonode-Syria_IDPSites_2015LateJun_HIU_DoS.kml', encoding='Latin-1') as kml_file_object:
+---> 10     dom = BeautifulSoup(kml_file_object,'xml')
+     11 
+     12 for pm in dom.findAll('Placemark'):
+
+/opt/conda/lib/python3.7/site-packages/bs4/__init__.py in __init__(self, markup, features, builder, parse_only, from_encoding, exclude_encodings, **kwargs)
+    194                     "Couldn't find a tree builder with the features you "
+    195                     "requested: %s. Do you need to install a parser library?"
+--> 196                     % ",".join(features))
+    197             builder = builder_class()
+    198             if not (original_features == builder.NAME or
+
+FeatureNotFound: Couldn't find a tree builder with the features you requested: xml. Do you need to install a parser library?
+## solution:
+need installation of xml parser 
