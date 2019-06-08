@@ -22,5 +22,22 @@ FeatureNotFound: Couldn't find a tree builder with the features you requested: l
 ## solution:
 ### lewis
 this issue can be resolved by installation of [lxml](https://github.com/cshukai/TA_DSA_python/blob/86af5988d6887cd16247d0cb8e44f44da6e40677/env_lewis.sh#L3) tested on  [virtual env](https://docs.python.org/3/library/venv.html) 
+
+(dsa) [shchang@lewis4-r630-login-node675 vm]$ more d3l9.py  
+from bs4 import BeautifulSoup
+
+# Defining an HTML String
+html = """
+<ul style="list-style-type:circle">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>"""
+
+# Parse the file into Soup
+soup = BeautifulSoup(html, "lxml")
+(dsa) [shchang@lewis4-r630-login-node675 vm]$ 
+
+
 ### conda
 tried the same package installation as described above but didn't work on conda, may need admin's help
