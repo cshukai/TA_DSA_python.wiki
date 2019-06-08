@@ -17,3 +17,17 @@ OperationalError                          Traceback (most recent call last)
 OperationalError: could not connect to server: Connection timed out
 	Is the server running on host "dbase.dsa.missouri.edu" (128.206.116.250) and accepting
 	TCP/IP connections on port 5432?
+
+## Solution:
+### Testing:
+(base) [shchang@lewis4-r630-login-node675 scratch]$ ping dbase.dsa.missouri.edu
+PING rvip.rnet.missouri.edu (128.206.116.250) 56(84) bytes of data.
+64 bytes from rvip.rnet.missouri.edu (128.206.116.250): icmp_seq=1 ttl=63 time=0.303 ms
+64 bytes from rvip.rnet.missouri.edu (128.206.116.250): icmp_seq=2 ttl=63 time=0.231 ms
+64 bytes from rvip.rnet.missouri.edu (128.206.116.250): icmp_seq=3 ttl=63 time=0.229 ms
+64 bytes from rvip.rnet.missouri.edu (128.206.116.250): icmp_seq=4 ttl=63 time=0.231 ms
+^C
+--- rvip.rnet.missouri.edu ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3001ms
+rtt min/avg/max/mdev = 0.229/0.248/0.303/0.035 ms
+
