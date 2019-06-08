@@ -34,7 +34,8 @@ html = """
 </ul>"""
 soup = BeautifulSoup(html, "lxml")
 ```
-(dsa) [shchang@lewis4-r630-login-node675 vm]$ python3 d3l9.py 
+(dsa) [shchang@lewis4-r630-login-node675 vm]$ python3 d3l9.py
+
 (dsa) [shchang@lewis4-r630-login-node675 vm]$ 
 
 ### conda
