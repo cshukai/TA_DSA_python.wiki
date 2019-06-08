@@ -21,6 +21,6 @@ FeatureNotFound                           Traceback (most recent call last)
 FeatureNotFound: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?
 ## solution:
 ### lewis
-this issue can be resolved by installation of [lxml]tested on (https://github.com/cshukai/TA_DSA_python/blob/86af5988d6887cd16247d0cb8e44f44da6e40677/env_lewis.sh#L3) [virtual env](https://docs.python.org/3/library/venv.html) 
+this issue can be resolved by installation of [lxml](https://github.com/cshukai/TA_DSA_python/blob/86af5988d6887cd16247d0cb8e44f44da6e40677/env_lewis.sh#L3) tested on (https://github.com/cshukai/TA_DSA_python/blob/86af5988d6887cd16247d0cb8e44f44da6e40677/env_lewis.sh#L3) [virtual env](https://docs.python.org/3/library/venv.html) 
 ### conda
-tried the same package installation as described above but didn't work on conda, may need admin's assistance
+tried the same package installation as described above but didn't work on conda, may need admin's help
