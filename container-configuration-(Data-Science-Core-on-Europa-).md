@@ -31,7 +31,8 @@ html = """
   <li>Tea</li>
   <li>Milk</li>
 </ul>"""
-soup = BeautifulSoup(html, "lxml")`
+soup = BeautifulSoup(html, "lxml")
+`
 
 
 ### conda
