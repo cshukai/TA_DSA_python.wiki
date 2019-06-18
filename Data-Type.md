@@ -6,3 +6,9 @@ special character will break the following code :
 `def firstfunc(username):
     print("Hey", username + '!')
     print(username + ',' ,"how are you doing?")`
+
+### solution
+
+`def firstfunc(username):
+    print("Hey", str(username) + '!')
+    print(username + ',' ,"how are you doing?")`
